@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ひょうご スタートアップ資金調達ノート</title>
+<meta name="description" content="兵庫県・神戸市のスタートアップが使える資金調達の手段と支援プログラムを、公開情報をもとに整理した個人運営の情報サイトです。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Noto+Sans+JP:wght@400;500;700&family=Zen+Old+Mincho:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<header class="site-head">
+  <div class="wrap">
+    <a class="logo" href="./">ひょうご スタートアップ資金調達ノート</a>
+    <nav>
+      <a href="#map">資金調達マップ</a>
+      <a href="#programs">制度・プログラム</a>
+      <a href="#articles">記事</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<!-- ============ ヒーロー：テーゼ＋マップ ============ -->
+<div class="wrap hero">
+  <p class="kicker mono">Hyogo &amp; Kobe / Startup Funding Notes</p>
+  <h1>兵庫のシード期は、<br>「出資」より先に見るべき窓口がある。</h1>
+  <p class="thesis">
+    スタートアップの資金調達というとベンチャーキャピタルからの出資が思い浮かびますが、国内の投資資金は首都圏に集中しており、<strong>関西に回る額は全体の数パーセント</strong>にとどまります。一方で兵庫県・神戸市には、融資・保証・補助金・実証機会を組み合わせた公的な支援の層が厚く積まれています。このサイトは、県内のプレシード〜シード期の起業家が「どの窓口が自分の段階に合うのか」を一望できるよう、公開情報だけを使って地図を描きなおす試みです。
+  </p>
+</div>
+
+<!-- ============ シグネチャ：資金調達マップ ============ -->
+<div class="wrap map" id="map">
+  <p class="sec-label mono">THE MAP</p>
+  <h2 class="sec-title">段階 × 支援の性格でみる、兵庫の調達マップ</h2>
+  <p class="sec-lead">横軸は事業の段階、縦軸は支援の性格です。同じ「支援」でも、返す必要があるお金か、株式と引き換えのお金か、そもそもお金ではないかで、準備すべきものがまるで違います。</p>
+
+  <p class="scroll-hint">← 横にスクロールできます →</p>
+  <div class="map-frame">
+    <div class="map-grid">
+      <div class="corner"></div>
+      <div class="col-head">プレシード<small>構想・設立前後</small></div>
+      <div class="col-head">シード<small>MVP・初期顧客</small></div>
+      <div class="col-head">アーリー以降<small>PMF・拡大</small></div>
+
+      <div class="row-head">出資<br>（エクイティ）</div>
+      <div class="cell">
+        <span class="chip">エンジェル投資家</span>
+      </div>
+      <div class="cell">
+        <a class="chip" href="#hksf">ひょうご神戸スタートアップファンド</a>
+        <span class="chip">シード特化VC</span>
+        <a class="chip is-focus" href="articles/kinyu-bukai.html">金融部会のピッチ</a>
+      </div>
+      <div class="cell">
+        <span class="chip">国内VC（シリーズA以降）</span>
+        <a class="chip" href="#hksf">ひょうご神戸スタートアップファンド</a>
+      </div>
+
+      <div class="row-head">融資・保証<br>（デット）</div>
+      <div class="cell">
+        <span class="chip">公的機関の創業融資</span>
+        <span class="chip">信用保証付き創業融資</span>
+      </div>
+      <div class="cell">
+        <a class="chip" href="#challenge">ひょうごチャレンジ起業支援貸付</a>
+        <a class="chip is-focus" href="articles/kinyu-bukai.html">金融部会のピッチ</a>
+        <span class="chip">民間金融機関のプロパー融資</span>
+      </div>
+      <div class="cell">
+        <span class="chip">成長資金・制度融資</span>
+      </div>
+
+      <div class="row-head">お金以外<br>（伴走・実証・場）</div>
+      <div class="cell">
+        <a class="chip" href="#plaza">起業プラザひょうご</a>
+        <a class="chip" href="#koshien">スタートアップチャレンジ甲子園</a>
+      </div>
+      <div class="cell">
+        <a class="chip" href="#uik">Urban Innovation KOBE</a>
+        <a class="chip" href="#impact">地域ソーシャルインパクト創出支援</a>
+        <a class="chip" href="#kbic">神戸医療産業都市（KBIC）</a>
+      </div>
+      <div class="cell">
+        <a class="chip" href="#leap">Leap Forward HYOGO</a>
+        <a class="chip" href="#oi">オープンイノベーション助成金</a>
+      </div>
+    </div>
+  </div>
+  <p class="map-note">
+    ※ 配置は各制度の公表されている対象・趣旨からの整理であり、公式な区分ではありません。多くの制度は隣接する段階にもまたがります。<span class="mono" style="color:var(--mark)">マゼンタ</span>は、出資と融資の両面から検討される場を示しています。
+  </p>
+</div>
+
+<!-- ============ 数字 ============ -->
+<section class="block wrap">
+  <p class="sec-label mono">BY THE NUMBERS</p>
+  <h2 class="sec-title">まず、置かれている環境を数字で</h2>
+  <p class="sec-lead">楽観でも悲観でもなく、現実を踏まえて戦略を立てるための前提です。</p>
+  <div class="figures">
+    <div>
+      <span class="num mono">73<span>.4%</span></span>
+      <p class="cap">2025年の国内スタートアップ資金調達額のうち、東京都が占める割合。関西6府県の合計は5.5%。<a href="#src-1">[1]</a></p>
+    </div>
+    <div>
+      <span class="num mono">43<span>社</span></span>
+      <p class="cap">2025年に資金調達ができた兵庫県の企業数。関西231社のうちの一部で、東京は1,842社。<a href="#src-1">[1]</a></p>
+    </div>
+    <div>
+      <span class="num mono">約4,000<span>万円</span></span>
+      <p class="cap">国内シードラウンドの調達額中央値。ポストマネー評価額の中央値は約4億円。<a href="#src-1">[1]</a></p>
+    </div>
+  </div>
+  <p class="map-note">出資の椅子の数が限られている以上、兵庫で事業を立ち上げるなら、融資・保証・補助金・実証機会をどう組み合わせるかが現実的な論点になります。</p>
+</section>
+
+<!-- ============ プログラム一覧 ============ -->
+<section class="block wrap" id="programs">
+  <p class="sec-label mono">DIRECTORY</p>
+  <h2 class="sec-title">県内で使える主な制度・プログラム</h2>
+  <p class="sec-lead">公表されている要件・趣旨のみを記載しています。募集時期や条件は変わるため、応募前に必ず各公式ページで最新の情報をご確認ください。</p>
+
+  <div class="programs">
+
+    <article class="prog" id="hksf">
+      <h3><a href="https://web.pref.hyogo.lg.jp/sr10/hksf.html" target="_blank" rel="noopener">ひょうご神戸スタートアップファンド（HKSF）</a></h3>
+      <p class="meta mono"><span>出資</span><span>シード〜アーリー</span><span>兵庫県・神戸市＋民間</span></p>
+      <p>兵庫県が神戸市や民間企業等と連携し、令和3年3月に設立した投資ファンド。投資対象は、県内に本社または拠点を有する企業、もしくは今後拠点を設ける予定のシード期・アーリー期を中心としたスタートアップとされています。首都圏に集中する投資資金のパイプを地方で太くすることが設立の背景にあります。</p>
+      <p class="src">出典：兵庫県／BIG Impact <a href="#src-2">[2]</a></p>
+    </article>
+
+    <article class="prog is-debt" id="challenge">
+      <h3><a href="https://web.hyogo-iic.ne.jp/kigyo/challengekasituke" target="_blank" rel="noopener">ひょうごチャレンジ起業支援貸付</a></h3>
+      <p class="meta mono"><span>融資</span><span>創業期</span><span>ひょうご産業活性化センター</span></p>
+      <p>「ひょうご神戸・ピッチイベント」（旧ひょうご・神戸チャレンジマーケット）との連携事業。兵庫県内に主たる事業所を有し、有望なビジネスプランを持って起業等にチャレンジする方が対象です。ピッチへの応募と貸付を同時に申請できる設計になっており、創業後5年以上の場合は経営革新計画の認定取得が条件となります。</p>
+      <p class="src">出典：公益財団法人ひょうご産業活性化センター <a href="#src-3">[3]</a></p>
+    </article>
+
+    <article class="prog" id="uik">
+      <h3><a href="https://www.city.kobe.lg.jp/a14333/uik.html" target="_blank" rel="noopener">Urban Innovation KOBE（UIK）</a></h3>
+      <p class="meta mono"><span>実証機会＋支援金</span><span>シード〜</span><span>神戸市</span></p>
+      <p>2017年に始まった神戸市の官民共創プログラムで、これまで約70件の官民連携・実証プロジェクトに伴走してきました。令和8年度は、市が提示する行政課題に挑む「地域・行政課題型」（実証支援金は最大100万円／件）と、企業側がテーマを提案する「自由提案型」の2枠で実施。実証で成果が出た結果、翌年度以降の本格契約に至った例も少なくないとされています。</p>
+      <p class="src">出典：神戸市／報道発表 <a href="#src-4">[4]</a></p>
+    </article>
+
+    <article class="prog" id="leap">
+      <h3><a href="https://web.pref.hyogo.lg.jp/sr10/press/20260618.html" target="_blank" rel="noopener">Leap Forward HYOGO</a></h3>
+      <p class="meta mono"><span>ハンズオン支援</span><span>成長期</span><span>兵庫県</span></p>
+      <p>社会課題の解決に挑み地域経済の牽引を目指すスタートアップに対する、協業先・販路開拓を中心とした約1年間のハンズオン支援プログラム。協業先開拓・広報PR・資金調達支援・定期メンタリングで構成され、2026年度は5社が採択されました。前年度は採択5社合計で新規面談マッチング120件、ピッチ機会20件などの実績が公表されています。</p>
+      <p class="src">出典：兵庫県記者発表（2026年6月18日） <a href="#src-5">[5]</a></p>
+    </article>
+
+    <article class="prog" id="impact">
+      <h3><a href="https://www.city.kobe.lg.jp/a14333/impact.html" target="_blank" rel="noopener">地域ソーシャルインパクト創出支援事業</a></h3>
+      <p class="meta mono"><span>伴走支援</span><span>シード〜</span><span>神戸市</span></p>
+      <p>社会的インパクトの創出を目指す事業者向けの伴走支援。2026年度は2026年8月から2027年2月頃までを支援期間とし、期間中に1時間程度の面談を4回程度実施する設計です。応募は所定フォーマットの申請書を事務局へメール提出する方式です。</p>
+      <p class="src">出典：神戸市 <a href="#src-6">[6]</a></p>
+    </article>
+
+    <article class="prog" id="kbic">
+      <h3><a href="https://www.fbri-kobe.org/kbic/service/field05/" target="_blank" rel="noopener">神戸医療産業都市（KBIC）のスタートアップ支援</a></h3>
+      <p class="meta mono"><span>伴走支援</span><span>シード〜アーリー</span><span>神戸医療産業都市推進機構</span></p>
+      <p>医療・ヘルスケア領域に特化した支援で、シード期からアーリーステージを対象に成長段階に応じた伴走支援を行う点が特徴です。ライフサイエンスビジネスの専門家が領域・ステージに合わせてアドバイザーを選任するアドバイザリープログラム（KLSAP）も用意されています。</p>
+      <p class="src">出典：神戸医療産業都市ポータルサイト <a href="#src-7">[7]</a></p>
+    </article>
+
+    <article class="prog" id="plaza">
+      <h3><a href="https://www.kigyoplaza-hyogo.jp/" target="_blank" rel="noopener">起業プラザひょうご</a></h3>
+      <p class="meta mono"><span>場・相談</span><span>プレシード〜</span><span>兵庫県／ひょうご産業活性化センター</span></p>
+      <p>起業に興味がある人から起業直後の人までを対象とした拠点で、オフィススペースに加え、専門家によるアドバイス、セミナー、起業仲間とつながるコミュニティを提供しています（神戸市中央区浪花町）。姫路にも拠点があります。県内のピッチイベントやセミナーの会場としても頻繁に使われており、情報が集まる場所です。</p>
+      <p class="src">出典：起業プラザひょうご／ひょうご産業活性化センター <a href="#src-8">[8]</a></p>
+    </article>
+
+    <article class="prog" id="oi">
+      <h3><a href="https://web.hyogo-iic.ne.jp/shinjigyo" target="_blank" rel="noopener">オープンイノベーション助成金</a></h3>
+      <p class="meta mono"><span>助成金</span><span>連携案件</span><span>ひょうご産業活性化センター</span></p>
+      <p>県内企業とスタートアップ等の連携による新事業創出を後押しする助成制度。2026年度は4月17日から7月31日までが募集期間でした。年度ごとに募集時期が設定されるため、翌年度の公募開始に合わせて準備するのが現実的です。</p>
+      <p class="src">出典：公益財団法人ひょうご産業活性化センター <a href="#src-8">[8]</a></p>
+    </article>
+
+    <article class="prog" id="koshien">
+      <h3><a href="https://web.pref.hyogo.lg.jp/sr10/startupkoshien.html" target="_blank" rel="noopener">スタートアップチャレンジ甲子園</a></h3>
+      <p class="meta mono"><span>コンテスト</span><span>構想段階</span><span>兵庫県・大阪府</span></p>
+      <p>兵庫県と大阪府が共同開催するビジネスプランコンテスト。中高生等の「ジュニア部門」と大学生〜30歳未満の「シニア部門」があり、受賞者には起業プラザひょうごの1年間無料利用権などが付与されます。金融機関がサポーター企業としてメンタリングやビジネスプランのブラッシュアップを提供する枠もあり、構想段階から支援機関と接点を持てる入口になっています。</p>
+      <p class="src">出典：兵庫県 <a href="#src-9">[9]</a></p>
+    </article>
+
+  </div>
+</section>
+
+<!-- ============ 記事 ============ -->
+<section class="block wrap" id="articles">
+  <p class="sec-label mono">NOTES</p>
+  <h2 class="sec-title">読みもの</h2>
+  <p class="sec-lead">制度の一覧だけでは見えてこない、使い方や考え方の部分を書き留めています。</p>
+  <div class="articles">
+    <a class="article-card" href="articles/kinyu-bukai.html">
+      <span class="date mono">2026.12</span>
+      <h3>地域の金融機関が集まる「金融部会」とは何か</h3>
+      <p>ひょうご神戸スタートアップ・エコシステムコンソーシアムに置かれた金融部会の仕組みを、公開情報から読み解きます。クローズドピッチに登壇するとは、どういうことなのか。</p>
+    </a>
+    <a class="article-card" href="articles/debt-and-equity.html">
+      <span class="date mono">2026.12</span>
+      <h3>シード期に、デットとエクイティをどう使い分けるか</h3>
+      <p>出資だけが資金調達ではありません。返す前提のお金と、株式と引き換えのお金。それぞれが向く場面と、審査で見られているものの違いを整理します。</p>
+    </a>
+  </div>
+</section>
+
+<!-- ============ 出典 ============ -->
+<section class="block wrap">
+  <p class="sec-label mono">SOURCES</p>
+  <h2 class="sec-title">出典一覧</h2>
+  <div class="sources">
+    <ol>
+      <li id="src-1">スタートアップ関西「関西で起業する人のための資金調達ガイド 2026」（スピーダ「Japan Startup Finance」の集計を引用した記事。本サイトは当該記事からの二次引用） <a href="https://startupkansai.com/blog/seed-funding-guide-kansai/" target="_blank" rel="noopener">https://startupkansai.com/blog/seed-funding-guide-kansai/</a></li>
+      <li id="src-2">兵庫県「ひょうご神戸スタートアップファンドによる支援」 <a href="https://web.pref.hyogo.lg.jp/sr10/hksf.html" target="_blank" rel="noopener">https://web.pref.hyogo.lg.jp/sr10/hksf.html</a>／BIG Impact株式会社「HKSF」 <a href="https://big-impactfund.com/hksf/" target="_blank" rel="noopener">https://big-impactfund.com/hksf/</a></li>
+      <li id="src-3">公益財団法人ひょうご産業活性化センター「ひょうごチャレンジ起業支援貸付」 <a href="https://web.hyogo-iic.ne.jp/kigyo/challengekasituke" target="_blank" rel="noopener">https://web.hyogo-iic.ne.jp/kigyo/challengekasituke</a></li>
+      <li id="src-4">神戸市「Urban Innovation KOBE」 <a href="https://www.city.kobe.lg.jp/a14333/uik.html" target="_blank" rel="noopener">https://www.city.kobe.lg.jp/a14333/uik.html</a></li>
+      <li id="src-5">兵庫県記者発表「兵庫県スタートアップ成長支援プログラム『Leap Forward HYOGO』採択スタートアップ5社決定＆キックオフイベント開催」（2026年6月18日） <a href="https://web.pref.hyogo.lg.jp/sr10/press/20260618.html" target="_blank" rel="noopener">https://web.pref.hyogo.lg.jp/sr10/press/20260618.html</a></li>
+      <li id="src-6">神戸市「地域ソーシャルインパクト創出支援事業」 <a href="https://www.city.kobe.lg.jp/a14333/impact.html" target="_blank" rel="noopener">https://www.city.kobe.lg.jp/a14333/impact.html</a></li>
+      <li id="src-7">神戸医療産業都市ポータルサイト「医療・ヘルスケアのスタートアップ支援」 <a href="https://www.fbri-kobe.org/kbic/service/field05/" target="_blank" rel="noopener">https://www.fbri-kobe.org/kbic/service/field05/</a></li>
+      <li id="src-8">公益財団法人ひょうご産業活性化センター「創業・新事業」 <a href="https://web.hyogo-iic.ne.jp/shinjigyo" target="_blank" rel="noopener">https://web.hyogo-iic.ne.jp/shinjigyo</a></li>
+      <li id="src-9">兵庫県「スタートアップチャレンジ甲子園」 <a href="https://web.pref.hyogo.lg.jp/sr10/startupkoshien.html" target="_blank" rel="noopener">https://web.pref.hyogo.lg.jp/sr10/startupkoshien.html</a></li>
+      <li id="src-10">神戸市「ひょうご神戸スタートアップ・エコシステムコンソーシアム」 <a href="https://www.city.kobe.lg.jp/a14333/business/sangyoshinko/shokogyo/venture/newindustry/hyogokobestartupecosystem.html" target="_blank" rel="noopener">https://www.city.kobe.lg.jp/a14333/business/sangyoshinko/shokogyo/venture/newindustry/hyogokobestartupecosystem.html</a></li>
+    </ol>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <p><b>ひょうご スタートアップ資金調達ノート</b>　兵庫県・神戸市のスタートアップ資金調達に関する公開情報を、個人が趣味として整理・記録しているサイトです。特定の団体・企業・金融機関を代表するものではありません。</p>
+    <p class="disclaimer">掲載内容は公表資料をもとにした整理であり、正確性・最新性を保証するものではありません。制度の要件や募集時期は変更されることがあるため、実際の検討にあたっては必ず各公式ページおよび各窓口でご確認ください。また、本サイトは融資・出資その他の金融取引を勧誘するものではなく、個別の資金調達や投資の判断に関する助言を行うものでもありません。</p>
+    <p class="disclaimer mono" style="font-size:11.5px">最終更新：2026年12月</p>
+  </div>
+</footer>
+
+</body>
+</html>
